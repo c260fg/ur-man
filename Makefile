@@ -25,8 +25,8 @@
 #    If not, see <https://www.gnu.org/licenses/>.
 
 _VERSION ?= insert.version.here
-_PROJECT=evm-wallet
-_PROJECT_NPM=$(_PROJECT).js
+_PROJECT=ur
+_PROJECT_NPM=user-repository
 _NPM ?= true
 PREFIX ?= /usr/local
 DOC_DIR=$(DESTDIR)$(PREFIX)/share/doc/$(_PROJECT)

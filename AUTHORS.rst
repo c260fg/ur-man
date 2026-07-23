@@ -2,7 +2,8 @@
    SPDX-License-Identifier: AGPL-3.0-or-later
 
    -------------------------------------------------------
-   Copyright © 2024, 2025, 2026
+   Copyright © 2022, 2023, 2024,
+               2025, 2026
                Pellegrino Prevete
 
    All rights reserved
@@ -28,7 +29,7 @@
 
 
 =================================
-EVM Wallet manuals authors
+Ur manuals authors
 =================================
 
 * Pellegrino Prevete
