@@ -1,20 +1,4 @@
 .. |version| replace:: insert.version.here
-
-.. [1]  `ur`_
-.. [2]  `ur-package-info`_
-.. [3]  `ur-packages`_
-.. [4]  `ur-publishers`_
-.. [5]  `ur-purchase`_
-.. [6]  `pub`_
-
-
-See also
-============
-
-.. [7]  `Ur documentation`_
-.. [8]  `Ur Github git repository`_
-
-
 .. _ur:
      insert.domain.here/ur.html
 .. _ur-package-info:
