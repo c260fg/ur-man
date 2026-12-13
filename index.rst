@@ -40,11 +40,43 @@ GNU Bash reference client manual
 ==================================
 
 .. [1]  `ur`_
+
+        Reference implementation of the Ur,
+        the decentralized, distributed, uncensorable, undeletable,
+        permissionless user repository and application store
+        of Life and DogeOS.
+
+
 .. [2]  `ur-package-info`_
+
+        Command to retrieve various
+        informations about a package published on the
+        user repository.
+
+
 .. [3]  `ur-packages`_
+
+        User Repository packages' list management
+
+
 .. [4]  `ur-publishers`_
+
+        Command through which
+        users can update and retrieve the list of the
+        user repository publishers and register themselves
+        as publishers.
+
+
 .. [5]  `ur-purchase`_
+
+        Command to make and manage purchases of applications
+        of other media on the application store.
+
+
 .. [6]  `pub`_
+
+        Reference program to publish application packages
+        on the Ur.
 
 
 See also
